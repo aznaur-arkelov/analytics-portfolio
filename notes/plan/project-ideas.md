@@ -1,6 +1,6 @@
 # Идеи портфолио-проекта
 
-Составлено 2026-12-16 на основе конспекта [notion-career-track-data.md](notion-career-track-data.md) и зон роста: A/B-тесты и статистика, Python в production, продуктовые метрики.
+Составлено 2026-12-16 на основе конспекта [notion-career-track-data.md](../sources/notion-career-track-data.md) и зон роста: A/B-тесты и статистика, Python в production, продуктовые метрики.
 
 ## Кратко
 
